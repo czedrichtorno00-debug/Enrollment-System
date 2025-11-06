@@ -1,0 +1,213 @@
+boolean payArea = false;
+                                while (!payArea) {
+                                        System.out.println(
+                                                        "|=================================================================================|");
+                                        System.out.println(
+                                                        "|============================== Choose Payment Method=============================|");
+                                        System.out.println(
+                                                        "|=================================================================================|");
+                                        System.out.println(
+                                                        "| [1] Full Payment                                                                |");
+                                        System.out.println(
+                                                        "| [2] Installment Payment                                                         |");
+                                        System.out.println(
+                                                        "|=================================================================================|");
+                                        System.out.println(
+                                                        "| Select Payment Method:                                                          |");
+                                        System.out.print("| Selection: ");
+                                        int payChoice = sc.nextInt();
+
+                                        if (payChoice == 1) {
+                                                double cash = 0;
+                                                while (true) {
+                                                        System.out.println(
+                                                                        "\n|=================================================================================|");
+                                                        System.out.println(
+                                                                        "|============================== FULL PAYMENT RECEIPT =============================|");
+                                                        System.out.println(
+                                                                        "|=================================================================================|");
+                                                        System.out.printf("| Total Tuition: Php %.2f\n", totalAss);
+                                                        System.out.println(
+                                                                        "|=================================================================================|");
+                                                        System.out.print("| Enter cash amount: Php ");
+                                                        cash = sc.nextDouble();
+
+                                                        if (cash >= totalAss) {
+                                                                break;
+                                                        } else {
+                                                                System.out.println(
+                                                                                "|=================================================================================|");
+                                                                System.out.println(
+                                                                                "| Insufficient amount. Please enter enough cash.                                  |");
+                                                                System.out.println(
+                                                                                "|=================================================================================|");
+                                                        }
+                                                }
+                                                double change = cash - totalAss;
+
+                                                System.out.println(
+                                                                "|=================================================================================|");
+                                                System.out.println(
+                                                                "|=================================================================================|");
+                                                System.out.println(
+                                                                "|                                                                                  |");
+                                                System.out.println("| Student: " + firstName + " " + middleName + " "
+                                                                + lastName);
+                                                System.out.println("| Course: " + courses[choice - 1]);
+                                                System.out.println("| Level/Sem: "
+                                                                + ((year == 0) ? "Midyear" : "Year " + year) + " / Sem "
+                                                                + sem);
+                                                System.out.println("| School: " + schoolName + "  LRN: " + lrn);
+                                                System.out.println("| Contact: " + contactNo + "  Email: " + email);
+                                                System.out.println(
+                                                                "|                                                                                 |");
+                                                System.out.println(
+                                                                "|=================================================================================|");
+                                                System.out.println(
+                                                                "|=============================== FULL PAYMENT RECEIPT ============================|");
+                                                System.out.println(
+                                                                "|=================================================================================|");
+                                                System.out.println(
+                                                                "| Current selected:                                                               |");
+                                                System.out.println("| Course: " + courseName);
+                                                System.out.println("| Level:  " + yearStr + "    Semester: " + sem);
+                                                System.out.println(
+                                                                "|=================================================================================|");
+                                                System.out.println(
+                                                                "| Tuition Fee Breakdown:                                                           ");
+                                                System.out.println("| Tuition Fee: " + unit1 + "x 100/unit ="
+                                                                + unit1 * 100 + "");
+                                                System.out.println("| Tuition Fee: " + unit2 + "x 50/unit ="
+                                                                + unit2 * 50 + "");
+                                                System.out.println(
+                                                                "| Laboratory Fees:                                                                  ");
+                                                System.out.println("| Computer Laboratory: " + lab + "x 450/subject ="
+                                                                + lab * 450 + "");
+                                                System.out.println(
+                                                                "|=================================================================================|");
+                                                System.out.println(
+                                                                "|=================================================================================|");
+                                                System.out.println(
+                                                                "|Tuition Fee Information:                                                         |");
+                                                System.out.println(
+                                                                "|=================================================================================|");
+                                                System.out.println(
+                                                                "|=================================================================================|");
+                                                System.out.println("| Tuition Fee: " + unit1 + "x 100/unit = P"
+                                                                + unit1 * 100 + "");
+                                                System.out.println("| Tuition Fee: " + unit2 + "x 50/unit = P"
+                                                                + unit2 * 50 + "");
+                                                System.out.println(
+                                                                "| Laboratory Fees:                                                                  ");
+                                                System.out.println(
+                                                                "| Computer Laboratory: " + lab + "x 450/subject = P"
+                                                                                + lab * 450 + "");
+                                                System.out.println(
+                                                                "|                                                                                  ");
+                                                System.out.println(
+                                                                "| Miscellaneous Fees:                                                             ");
+                                                System.out.println("| SBO/SSC/SSCF 60.00   ");
+                                                System.out.println(
+                                                                "| School Paper/University Organ Fee 50.00                                         ");
+                                                System.out.println(
+                                                                "| ID Fee 100.00                                                                   ");
+                                                System.out.println(
+                                                                "| Socio Cultural Fee 25.00                                                        ");
+                                                System.out.println(
+                                                                "| Insurance 40.00                                                                 ");
+                                                System.out.println(
+                                                                "| Journal Fee 50.00                                                               ");
+                                                System.out.println(
+                                                                "| Internet Fee 40.00                                                              ");
+                                                System.out.println(
+                                                                "| Student Development Fee 500.00                                                  ");
+                                                System.out.println(
+                                                                "| Entrance Fee 100.00                                                             ");
+                                                System.out.println(
+                                                                "| Athletics Fee 50.00                                                             ");
+                                                System.out.println(
+                                                                "| Guidance Fee 20.00                                                              ");
+                                                System.out.println(
+                                                                "| Library Fee 100.00                                                              ");
+                                                System.out.println(
+                                                                "| Medical and Dental Fee 50.00                                                    ");
+                                                System.out.println(
+                                                                "| Registration Fee 50.00  1,234.00                                                ");
+                                                System.out.println("| Total Asssessment: " + totalAss);
+                                                System.out.println(
+                                                                "|=================================================================================|");
+                                                System.out.printf("| Total Assesment: Php %,.2f\n", totalAss);
+                                                System.out.printf("| Cash  Received : Php %,.2f\n", cash);
+                                                System.out.printf("| Change: Php %,.2f\n", change);
+                                                System.out.println(
+                                                                "|=================================================================================|");
+                                                System.out.println(
+                                                                "| Status: PAID IN FULL                                                            |");
+                                                System.out.println(
+                                                                "| Thank you for your payment! Enrollment Complete                                 |");
+                                                System.out.println(
+                                                                "|=================================================================================|");
+                                                System.out.println("");
+                                                System.out.println("");
+                                                System.out.println("");
+                                                System.out.println("");
+                                                System.out.println("");
+                                                System.out.println("");
+
+                                                payArea = true;
+
+                                        } else if (payChoice == 2) {
+                                                int plan;
+
+                                                while (true) {
+                                                        System.out.println(
+                                                                        "\n|=================================================================================|");
+                                                        System.out.println(
+                                                                        "|========================== INSTALLMENT PAYMENT PLAN =============================|");
+                                                        System.out.println(
+                                                                        "|=================================================================================|");
+                                                        System.out.println(
+                                                                        "| Choose Installment Plan:                                                        |");
+                                                        System.out.println(
+                                                                        "| [2] 2 Payments                                                                  |");
+                                                        System.out.println(
+                                                                        "| [3] 3 Payments                                                                  |");
+                                                        System.out.println(
+                                                                        "| [4] 4 Payments                                                                  |");
+                                                        System.out.println(
+                                                                        "| [5] 5 Payments                                                                  |");
+                                                        System.out.println(
+                                                                        "|=================================================================================|");
+                                                        System.out.print("| Enter number of payments: ");
+
+                                                        plan = sc.nextInt();
+
+                                                        if (plan >= 2 && plan <= 5)
+                                                                break;
+
+                                                        System.out.println(
+                                                                        "| Invalid selection! Please choose 2, 3, 4, or 5.                                 |");
+                                                }
+
+                                                double installmentAmount = totalAss / plan;
+
+                                                double cash = 0;
+                                                while (true) {
+                                                        System.out.println(
+                                                                        "\n|=================================================================================|");
+                                                        System.out.printf("| Installment Plan Selected: %d payments\n",
+                                                                        plan);
+                                                        System.out.printf("| Amount per payment: Php %,.2f\n",
+                                                                        installmentAmount);
+                                                        System.out.println(
+                                                                        "|=================================================================================|");
+                                                        System.out.print("| Enter payment for installment #1: Php ");
+
+                                                        cash = sc.nextDouble();
+
+                                                        if (cash >= installmentAmount)
+                                                                break;
+
+                                                        System.out.println(
+                                                                        "| Insufficient payment. Please enter at least the installment amount.            |");
+                                                }
